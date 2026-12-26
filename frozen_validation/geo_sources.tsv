@@ -1,0 +1,9 @@
+path	url	sha256
+frozen_validation/inputs/GPL13158.annot.gz	https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13158/annot/GPL13158.annot.gz	d9eddd653c200c9ac1b282b441079a19e890914929b35792a4e99ce4eba3b0d0
+frozen_validation/inputs/GSE116174_clinical.xls.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116174/suppl/GSE116174_HCC-64-u133_plus_2_clinical_data.xls.gz	da79a24c53778d29f516a68da671a7d80fc15b43ecd03362a6a1501f1205702c
+frozen_validation/inputs/GSE116174_series_matrix.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116174/matrix/GSE116174_series_matrix.txt.gz	63232a2ae6af1005edf6094fe1c6815b7050abe5cce64f29839451be42bf4e59
+extension/inputs/GPL3921.annot.gz	https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL3nnn/GPL3921/annot/GPL3921.annot.gz	72ddaac9e503b262b8389298820eaa84dd5d520754a83cc653cc81f51d83405e
+extension/inputs/GSE14520_Extra_Supplement.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14520/suppl/GSE14520_Extra_Supplement.txt.gz	e3fbd984c2667e3656e75b6f8380977b919d0eff2e8949ae3610c45304ecd4bf
+extension/inputs/GSE14520_GPL3921_series_matrix.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14520/matrix/GSE14520-GPL3921_series_matrix.txt.gz	03e1c64abf40f9fd09d52870efdcb23bb4a2ca7582810fe27cacdf83fefe1a60
+extension/inputs/GSE76427_series_matrix.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76427/matrix/GSE76427_series_matrix.txt.gz	43050cc3e7740e7d4ce10e374f37f1f30c8119bef01c8f04dcd0dfe78db8ae8d
+extension/inputs/GPL10558.annot.gz	https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10558/annot/GPL10558.annot.gz	c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45

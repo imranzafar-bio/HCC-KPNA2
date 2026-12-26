@@ -1,0 +1,7 @@
+analysis	genes	DEG	up	down	immune_DEG	HK_DEG
+reproduced	20848	4021	2616	1405	577	0
+corrected	20848	949	384	565	167	0
+paired_subset_sensitivity	20848	865	366	499	151	0
+leave_out_GSE84402	20848	924	377	547	158	0
+leave_out_GSE101685	20848	821	352	469	141	0
+leave_out_GSE62232	20848	1124	466	658	200	0

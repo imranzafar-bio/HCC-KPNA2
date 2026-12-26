@@ -1,0 +1,3 @@
+network	input_genes	mapped	edges	components	largest_component	isolates	modules
+immune	167	167	298	61	100	54	67
+signature	23	23	1	22	2	21	22

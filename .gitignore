@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project inputs and participant-level outputs
+/raw/
+/original/
+/chat_files/
+**/inputs/
+**/refs/
+**/logs/
+*.gz
+*.zip
+*.docx
+*.xls*
+*.log
+.env*
+__pycache__/
+.venv/
+*_scores.tsv
+*matched*.tsv
+*linkage*
+*mixture*
+*OOF_predictions*
+*ssGSEA.tsv
+frozen_baseline.tsv
+GEO_sample_QC.tsv

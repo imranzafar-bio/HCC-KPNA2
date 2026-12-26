@@ -1,0 +1,1064 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="A1BG"/>
+<node id="ACAA1"/>
+<node id="AGL"/>
+<node id="ALDOA"/>
+<node id="ANG"/>
+<node id="ANXA2"/>
+<node id="ANXA3"/>
+<node id="APCS"/>
+<node id="ARPC1B"/>
+<node id="ATP6V1C1"/>
+<node id="BIRC5"/>
+<node id="C1R"/>
+<node id="C1S"/>
+<node id="C4BPA"/>
+<node id="C6"/>
+<node id="C7"/>
+<node id="C8A"/>
+<node id="C8B"/>
+<node id="C9"/>
+<node id="CAT"/>
+<node id="CCL2"/>
+<node id="CCL20"/>
+<node id="CCL4"/>
+<node id="CD14"/>
+<node id="CD1D"/>
+<node id="CD24"/>
+<node id="CDA"/>
+<node id="CDC20"/>
+<node id="CDK1"/>
+<node id="CDKN2A"/>
+<node id="CEBPD"/>
+<node id="CENPE"/>
+<node id="CFHR3"/>
+<node id="CFHR4"/>
+<node id="CFHR5"/>
+<node id="CFI"/>
+<node id="CFP"/>
+<node id="CKAP4"/>
+<node id="CLEC4G"/>
+<node id="CLEC4M"/>
+<node id="COL1A2"/>
+<node id="COLEC10"/>
+<node id="COLEC11"/>
+<node id="CPN2"/>
+<node id="CRP"/>
+<node id="CTSA"/>
+<node id="CTSO"/>
+<node id="CXCL11"/>
+<node id="CXCL12"/>
+<node id="CXCL14"/>
+<node id="CXCL2"/>
+<node id="CXCR2"/>
+<node id="DEFB1"/>
+<node id="DNASE1L3"/>
+<node id="DSN1"/>
+<node id="EDNRB"/>
+<node id="EGR1"/>
+<node id="EMILIN1"/>
+<node id="EXO1"/>
+<node id="EZH2"/>
+<node id="FABP5"/>
+<node id="FANCG"/>
+<node id="FCGR2B"/>
+<node id="FCN2"/>
+<node id="FCN3"/>
+<node id="FGA"/>
+<node id="FKBP1B"/>
+<node id="FOS"/>
+<node id="FOXF1"/>
+<node id="GHR"/>
+<node id="GLA"/>
+<node id="GPNMB"/>
+<node id="HAMP"/>
+<node id="HBB"/>
+<node id="HELLS"/>
+<node id="HERC5"/>
+<node id="HP"/>
+<node id="HRG"/>
+<node id="HSP90AB1"/>
+<node id="ID2"/>
+<node id="IL13RA2"/>
+<node id="IL1RAP"/>
+<node id="IL33"/>
+<node id="ILF2"/>
+<node id="JCHAIN"/>
+<node id="JUNB"/>
+<node id="KCNJ8"/>
+<node id="KIF11"/>
+<node id="KIF15"/>
+<node id="KIF18A"/>
+<node id="KIF20A"/>
+<node id="KIF23"/>
+<node id="KIF2C"/>
+<node id="KIF4A"/>
+<node id="KLRB1"/>
+<node id="KLRF1"/>
+<node id="KPNA2"/>
+<node id="LEAP2"/>
+<node id="LEPR"/>
+<node id="LIFR"/>
+<node id="LILRB5"/>
+<node id="LMNB1"/>
+<node id="LPCAT1"/>
+<node id="LRG1"/>
+<node id="MAP2K1"/>
+<node id="MASP1"/>
+<node id="MASP2"/>
+<node id="MATR3"/>
+<node id="MBL2"/>
+<node id="MDK"/>
+<node id="MICB"/>
+<node id="MME"/>
+<node id="MMP1"/>
+<node id="MMP12"/>
+<node id="MRC1"/>
+<node id="MSH2"/>
+<node id="MT1G"/>
+<node id="MT2A"/>
+<node id="MUC13"/>
+<node id="NDRG1"/>
+<node id="NEU1"/>
+<node id="NUP155"/>
+<node id="PGLYRP2"/>
+<node id="PLA2G2A"/>
+<node id="PLAC8"/>
+<node id="PLG"/>
+<node id="PPBP"/>
+<node id="PRKDC"/>
+<node id="PSMD14"/>
+<node id="PSMD4"/>
+<node id="PTGS2"/>
+<node id="RACGAP1"/>
+<node id="RNF125"/>
+<node id="S100A12"/>
+<node id="S100A8"/>
+<node id="S100P"/>
+<node id="SCRIB"/>
+<node id="SEC24B"/>
+<node id="SELE"/>
+<node id="SERPING1"/>
+<node id="SFN"/>
+<node id="SIGIRR"/>
+<node id="SKAP1"/>
+<node id="SLC27A2"/>
+<node id="SOCS2"/>
+<node id="SOX4"/>
+<node id="STK39"/>
+<node id="THBS1"/>
+<node id="THY1"/>
+<node id="TKFC"/>
+<node id="TLR3"/>
+<node id="TMEM98"/>
+<node id="TNFRSF11B"/>
+<node id="TRIM6"/>
+<node id="TRIM71"/>
+<node id="TSLP"/>
+<node id="TTR"/>
+<node id="TUBA1B"/>
+<node id="TUBB2B"/>
+<node id="UBE2C"/>
+<node id="UBE2Q2"/>
+<node id="UBE2S"/>
+<node id="VNN1"/>
+<node id="VSIG4"/>
+<node id="XDH"/>
+<node id="YWHAZ"/>
+<node id="ZBTB16"/>
+<edge source="ALDOA" target="TKFC">
+  <data key="d0">920</data>
+</edge>
+<edge source="ANXA2" target="PLG">
+  <data key="d0">997</data>
+</edge>
+<edge source="APCS" target="C4BPA">
+  <data key="d0">711</data>
+</edge>
+<edge source="APCS" target="CRP">
+  <data key="d0">907</data>
+</edge>
+<edge source="APCS" target="FGA">
+  <data key="d0">791</data>
+</edge>
+<edge source="APCS" target="HRG">
+  <data key="d0">808</data>
+</edge>
+<edge source="APCS" target="MBL2">
+  <data key="d0">752</data>
+</edge>
+<edge source="APCS" target="TTR">
+  <data key="d0">949</data>
+</edge>
+<edge source="BIRC5" target="CDC20">
+  <data key="d0">995</data>
+</edge>
+<edge source="BIRC5" target="CDK1">
+  <data key="d0">997</data>
+</edge>
+<edge source="BIRC5" target="CENPE">
+  <data key="d0">963</data>
+</edge>
+<edge source="BIRC5" target="EXO1">
+  <data key="d0">823</data>
+</edge>
+<edge source="BIRC5" target="KIF11">
+  <data key="d0">957</data>
+</edge>
+<edge source="BIRC5" target="KIF15">
+  <data key="d0">835</data>
+</edge>
+<edge source="BIRC5" target="KIF20A">
+  <data key="d0">973</data>
+</edge>
+<edge source="BIRC5" target="KIF23">
+  <data key="d0">885</data>
+</edge>
+<edge source="BIRC5" target="KIF2C">
+  <data key="d0">972</data>
+</edge>
+<edge source="BIRC5" target="KIF4A">
+  <data key="d0">925</data>
+</edge>
+<edge source="BIRC5" target="KPNA2">
+  <data key="d0">818</data>
+</edge>
+<edge source="BIRC5" target="RACGAP1">
+  <data key="d0">827</data>
+</edge>
+<edge source="BIRC5" target="UBE2C">
+  <data key="d0">992</data>
+</edge>
+<edge source="C1R" target="C1S">
+  <data key="d0">999</data>
+</edge>
+<edge source="C1R" target="CFP">
+  <data key="d0">763</data>
+</edge>
+<edge source="C1R" target="COLEC11">
+  <data key="d0">850</data>
+</edge>
+<edge source="C1R" target="CRP">
+  <data key="d0">868</data>
+</edge>
+<edge source="C1R" target="FCN2">
+  <data key="d0">827</data>
+</edge>
+<edge source="C1R" target="FCN3">
+  <data key="d0">788</data>
+</edge>
+<edge source="C1R" target="MASP1">
+  <data key="d0">769</data>
+</edge>
+<edge source="C1R" target="MBL2">
+  <data key="d0">897</data>
+</edge>
+<edge source="C1R" target="SERPING1">
+  <data key="d0">999</data>
+</edge>
+<edge source="C1S" target="C4BPA">
+  <data key="d0">705</data>
+</edge>
+<edge source="C1S" target="CFP">
+  <data key="d0">769</data>
+</edge>
+<edge source="C1S" target="COLEC11">
+  <data key="d0">851</data>
+</edge>
+<edge source="C1S" target="CRP">
+  <data key="d0">835</data>
+</edge>
+<edge source="C1S" target="FCN2">
+  <data key="d0">835</data>
+</edge>
+<edge source="C1S" target="FCN3">
+  <data key="d0">824</data>
+</edge>
+<edge source="C1S" target="MASP1">
+  <data key="d0">851</data>
+</edge>
+<edge source="C1S" target="MASP2">
+  <data key="d0">703</data>
+</edge>
+<edge source="C1S" target="MBL2">
+  <data key="d0">897</data>
+</edge>
+<edge source="C1S" target="SERPING1">
+  <data key="d0">999</data>
+</edge>
+<edge source="C4BPA" target="CFI">
+  <data key="d0">816</data>
+</edge>
+<edge source="C4BPA" target="CRP">
+  <data key="d0">760</data>
+</edge>
+<edge source="C6" target="C7">
+  <data key="d0">995</data>
+</edge>
+<edge source="C6" target="C8A">
+  <data key="d0">985</data>
+</edge>
+<edge source="C6" target="C8B">
+  <data key="d0">984</data>
+</edge>
+<edge source="C6" target="C9">
+  <data key="d0">996</data>
+</edge>
+<edge source="C7" target="C8A">
+  <data key="d0">984</data>
+</edge>
+<edge source="C7" target="C8B">
+  <data key="d0">991</data>
+</edge>
+<edge source="C7" target="C9">
+  <data key="d0">986</data>
+</edge>
+<edge source="C8A" target="C8B">
+  <data key="d0">999</data>
+</edge>
+<edge source="C8A" target="C9">
+  <data key="d0">997</data>
+</edge>
+<edge source="C8A" target="FGA">
+  <data key="d0">753</data>
+</edge>
+<edge source="C8B" target="C9">
+  <data key="d0">989</data>
+</edge>
+<edge source="C9" target="CFI">
+  <data key="d0">707</data>
+</edge>
+<edge source="C9" target="FGA">
+  <data key="d0">731</data>
+</edge>
+<edge source="C9" target="PLG">
+  <data key="d0">757</data>
+</edge>
+<edge source="CCL2" target="CCL20">
+  <data key="d0">979</data>
+</edge>
+<edge source="CCL2" target="CCL4">
+  <data key="d0">787</data>
+</edge>
+<edge source="CCL2" target="CRP">
+  <data key="d0">816</data>
+</edge>
+<edge source="CCL2" target="CXCL11">
+  <data key="d0">796</data>
+</edge>
+<edge source="CCL2" target="CXCL12">
+  <data key="d0">841</data>
+</edge>
+<edge source="CCL2" target="CXCL2">
+  <data key="d0">929</data>
+</edge>
+<edge source="CCL2" target="CXCR2">
+  <data key="d0">997</data>
+</edge>
+<edge source="CCL2" target="FOS">
+  <data key="d0">756</data>
+</edge>
+<edge source="CCL2" target="IL33">
+  <data key="d0">706</data>
+</edge>
+<edge source="CCL2" target="MMP1">
+  <data key="d0">774</data>
+</edge>
+<edge source="CCL2" target="MMP12">
+  <data key="d0">750</data>
+</edge>
+<edge source="CCL2" target="MRC1">
+  <data key="d0">827</data>
+</edge>
+<edge source="CCL2" target="PTGS2">
+  <data key="d0">867</data>
+</edge>
+<edge source="CCL2" target="SELE">
+  <data key="d0">810</data>
+</edge>
+<edge source="CCL2" target="THBS1">
+  <data key="d0">742</data>
+</edge>
+<edge source="CCL2" target="TLR3">
+  <data key="d0">707</data>
+</edge>
+<edge source="CCL20" target="CCL4">
+  <data key="d0">940</data>
+</edge>
+<edge source="CCL20" target="CXCL11">
+  <data key="d0">999</data>
+</edge>
+<edge source="CCL20" target="CXCL12">
+  <data key="d0">999</data>
+</edge>
+<edge source="CCL20" target="CXCL2">
+  <data key="d0">951</data>
+</edge>
+<edge source="CCL20" target="CXCR2">
+  <data key="d0">949</data>
+</edge>
+<edge source="CCL20" target="PPBP">
+  <data key="d0">814</data>
+</edge>
+<edge source="CCL4" target="CXCL11">
+  <data key="d0">917</data>
+</edge>
+<edge source="CCL4" target="CXCL12">
+  <data key="d0">948</data>
+</edge>
+<edge source="CCL4" target="CXCL2">
+  <data key="d0">874</data>
+</edge>
+<edge source="CCL4" target="CXCR2">
+  <data key="d0">977</data>
+</edge>
+<edge source="CCL4" target="PPBP">
+  <data key="d0">842</data>
+</edge>
+<edge source="CD14" target="S100A8">
+  <data key="d0">746</data>
+</edge>
+<edge source="CD1D" target="GLA">
+  <data key="d0">713</data>
+</edge>
+<edge source="CD1D" target="KLRB1">
+  <data key="d0">852</data>
+</edge>
+<edge source="CD24" target="HSP90AB1">
+  <data key="d0">745</data>
+</edge>
+<edge source="CD24" target="SELE">
+  <data key="d0">899</data>
+</edge>
+<edge source="CD24" target="THY1">
+  <data key="d0">710</data>
+</edge>
+<edge source="CDC20" target="CDK1">
+  <data key="d0">999</data>
+</edge>
+<edge source="CDC20" target="CENPE">
+  <data key="d0">989</data>
+</edge>
+<edge source="CDC20" target="DSN1">
+  <data key="d0">731</data>
+</edge>
+<edge source="CDC20" target="EXO1">
+  <data key="d0">796</data>
+</edge>
+<edge source="CDC20" target="KIF11">
+  <data key="d0">987</data>
+</edge>
+<edge source="CDC20" target="KIF15">
+  <data key="d0">836</data>
+</edge>
+<edge source="CDC20" target="KIF18A">
+  <data key="d0">945</data>
+</edge>
+<edge source="CDC20" target="KIF20A">
+  <data key="d0">981</data>
+</edge>
+<edge source="CDC20" target="KIF23">
+  <data key="d0">797</data>
+</edge>
+<edge source="CDC20" target="KIF2C">
+  <data key="d0">995</data>
+</edge>
+<edge source="CDC20" target="KIF4A">
+  <data key="d0">941</data>
+</edge>
+<edge source="CDC20" target="KPNA2">
+  <data key="d0">712</data>
+</edge>
+<edge source="CDC20" target="RACGAP1">
+  <data key="d0">853</data>
+</edge>
+<edge source="CDC20" target="UBE2C">
+  <data key="d0">999</data>
+</edge>
+<edge source="CDC20" target="UBE2S">
+  <data key="d0">999</data>
+</edge>
+<edge source="CDK1" target="CDKN2A">
+  <data key="d0">818</data>
+</edge>
+<edge source="CDK1" target="CENPE">
+  <data key="d0">973</data>
+</edge>
+<edge source="CDK1" target="DSN1">
+  <data key="d0">710</data>
+</edge>
+<edge source="CDK1" target="EXO1">
+  <data key="d0">959</data>
+</edge>
+<edge source="CDK1" target="EZH2">
+  <data key="d0">965</data>
+</edge>
+<edge source="CDK1" target="HSP90AB1">
+  <data key="d0">809</data>
+</edge>
+<edge source="CDK1" target="KIF11">
+  <data key="d0">987</data>
+</edge>
+<edge source="CDK1" target="KIF15">
+  <data key="d0">856</data>
+</edge>
+<edge source="CDK1" target="KIF18A">
+  <data key="d0">843</data>
+</edge>
+<edge source="CDK1" target="KIF20A">
+  <data key="d0">958</data>
+</edge>
+<edge source="CDK1" target="KIF23">
+  <data key="d0">914</data>
+</edge>
+<edge source="CDK1" target="KIF2C">
+  <data key="d0">972</data>
+</edge>
+<edge source="CDK1" target="KIF4A">
+  <data key="d0">911</data>
+</edge>
+<edge source="CDK1" target="KPNA2">
+  <data key="d0">848</data>
+</edge>
+<edge source="CDK1" target="LMNB1">
+  <data key="d0">897</data>
+</edge>
+<edge source="CDK1" target="MAP2K1">
+  <data key="d0">837</data>
+</edge>
+<edge source="CDK1" target="RACGAP1">
+  <data key="d0">960</data>
+</edge>
+<edge source="CDK1" target="SFN">
+  <data key="d0">963</data>
+</edge>
+<edge source="CDK1" target="UBE2C">
+  <data key="d0">982</data>
+</edge>
+<edge source="CDK1" target="UBE2S">
+  <data key="d0">743</data>
+</edge>
+<edge source="CDKN2A" target="EZH2">
+  <data key="d0">813</data>
+</edge>
+<edge source="CEBPD" target="FOS">
+  <data key="d0">772</data>
+</edge>
+<edge source="CENPE" target="EXO1">
+  <data key="d0">781</data>
+</edge>
+<edge source="CENPE" target="KIF11">
+  <data key="d0">988</data>
+</edge>
+<edge source="CENPE" target="KIF15">
+  <data key="d0">932</data>
+</edge>
+<edge source="CENPE" target="KIF18A">
+  <data key="d0">985</data>
+</edge>
+<edge source="CENPE" target="KIF20A">
+  <data key="d0">967</data>
+</edge>
+<edge source="CENPE" target="KIF23">
+  <data key="d0">969</data>
+</edge>
+<edge source="CENPE" target="KIF2C">
+  <data key="d0">988</data>
+</edge>
+<edge source="CENPE" target="KIF4A">
+  <data key="d0">957</data>
+</edge>
+<edge source="CENPE" target="RACGAP1">
+  <data key="d0">833</data>
+</edge>
+<edge source="CENPE" target="UBE2C">
+  <data key="d0">803</data>
+</edge>
+<edge source="CFHR3" target="CFHR4">
+  <data key="d0">752</data>
+</edge>
+<edge source="CFHR3" target="CFHR5">
+  <data key="d0">769</data>
+</edge>
+<edge source="CFHR3" target="CFI">
+  <data key="d0">889</data>
+</edge>
+<edge source="CFHR4" target="CFHR5">
+  <data key="d0">814</data>
+</edge>
+<edge source="CFHR4" target="CFP">
+  <data key="d0">742</data>
+</edge>
+<edge source="CFHR4" target="CRP">
+  <data key="d0">985</data>
+</edge>
+<edge source="CFHR5" target="CFI">
+  <data key="d0">704</data>
+</edge>
+<edge source="CFHR5" target="CRP">
+  <data key="d0">873</data>
+</edge>
+<edge source="CFI" target="CFP">
+  <data key="d0">736</data>
+</edge>
+<edge source="CFI" target="FCN3">
+  <data key="d0">700</data>
+</edge>
+<edge source="CFI" target="MBL2">
+  <data key="d0">811</data>
+</edge>
+<edge source="CFP" target="MASP1">
+  <data key="d0">704</data>
+</edge>
+<edge source="CFP" target="MASP2">
+  <data key="d0">707</data>
+</edge>
+<edge source="CFP" target="MBL2">
+  <data key="d0">780</data>
+</edge>
+<edge source="CFP" target="SERPING1">
+  <data key="d0">774</data>
+</edge>
+<edge source="COL1A2" target="CXCL12">
+  <data key="d0">727</data>
+</edge>
+<edge source="COL1A2" target="THY1">
+  <data key="d0">734</data>
+</edge>
+<edge source="COLEC10" target="COLEC11">
+  <data key="d0">993</data>
+</edge>
+<edge source="COLEC10" target="FCN2">
+  <data key="d0">950</data>
+</edge>
+<edge source="COLEC10" target="FCN3">
+  <data key="d0">940</data>
+</edge>
+<edge source="COLEC10" target="MASP1">
+  <data key="d0">943</data>
+</edge>
+<edge source="COLEC10" target="MASP2">
+  <data key="d0">965</data>
+</edge>
+<edge source="COLEC10" target="MBL2">
+  <data key="d0">855</data>
+</edge>
+<edge source="COLEC11" target="FCN2">
+  <data key="d0">874</data>
+</edge>
+<edge source="COLEC11" target="FCN3">
+  <data key="d0">946</data>
+</edge>
+<edge source="COLEC11" target="MASP1">
+  <data key="d0">980</data>
+</edge>
+<edge source="COLEC11" target="MASP2">
+  <data key="d0">968</data>
+</edge>
+<edge source="COLEC11" target="MBL2">
+  <data key="d0">942</data>
+</edge>
+<edge source="CRP" target="FCN2">
+  <data key="d0">825</data>
+</edge>
+<edge source="CRP" target="HAMP">
+  <data key="d0">789</data>
+</edge>
+<edge source="CRP" target="HP">
+  <data key="d0">902</data>
+</edge>
+<edge source="CRP" target="MBL2">
+  <data key="d0">906</data>
+</edge>
+<edge source="CRP" target="PLG">
+  <data key="d0">807</data>
+</edge>
+<edge source="CRP" target="SELE">
+  <data key="d0">788</data>
+</edge>
+<edge source="CRP" target="TTR">
+  <data key="d0">792</data>
+</edge>
+<edge source="CTSA" target="NEU1">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL11" target="CXCL12">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL11" target="CXCL14">
+  <data key="d0">997</data>
+</edge>
+<edge source="CXCL11" target="CXCL2">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL11" target="CXCR2">
+  <data key="d0">942</data>
+</edge>
+<edge source="CXCL11" target="PPBP">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL12" target="CXCL14">
+  <data key="d0">998</data>
+</edge>
+<edge source="CXCL12" target="CXCL2">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL12" target="CXCR2">
+  <data key="d0">998</data>
+</edge>
+<edge source="CXCL12" target="PPBP">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL12" target="SELE">
+  <data key="d0">727</data>
+</edge>
+<edge source="CXCL14" target="CXCL2">
+  <data key="d0">995</data>
+</edge>
+<edge source="CXCL14" target="CXCR2">
+  <data key="d0">802</data>
+</edge>
+<edge source="CXCL14" target="PPBP">
+  <data key="d0">996</data>
+</edge>
+<edge source="CXCL2" target="CXCR2">
+  <data key="d0">999</data>
+</edge>
+<edge source="CXCL2" target="PPBP">
+  <data key="d0">775</data>
+</edge>
+<edge source="CXCL2" target="PTGS2">
+  <data key="d0">819</data>
+</edge>
+<edge source="CXCR2" target="PPBP">
+  <data key="d0">999</data>
+</edge>
+<edge source="EGR1" target="EZH2">
+  <data key="d0">798</data>
+</edge>
+<edge source="EGR1" target="FOS">
+  <data key="d0">995</data>
+</edge>
+<edge source="EGR1" target="JUNB">
+  <data key="d0">970</data>
+</edge>
+<edge source="EXO1" target="HELLS">
+  <data key="d0">777</data>
+</edge>
+<edge source="EXO1" target="KIF11">
+  <data key="d0">772</data>
+</edge>
+<edge source="EXO1" target="KIF15">
+  <data key="d0">730</data>
+</edge>
+<edge source="EXO1" target="KIF2C">
+  <data key="d0">764</data>
+</edge>
+<edge source="EXO1" target="MSH2">
+  <data key="d0">999</data>
+</edge>
+<edge source="EXO1" target="PRKDC">
+  <data key="d0">777</data>
+</edge>
+<edge source="EZH2" target="SOX4">
+  <data key="d0">874</data>
+</edge>
+<edge source="EZH2" target="ZBTB16">
+  <data key="d0">852</data>
+</edge>
+<edge source="FCGR2B" target="MRC1">
+  <data key="d0">756</data>
+</edge>
+<edge source="FCN2" target="FCN3">
+  <data key="d0">970</data>
+</edge>
+<edge source="FCN2" target="MASP1">
+  <data key="d0">999</data>
+</edge>
+<edge source="FCN2" target="MASP2">
+  <data key="d0">999</data>
+</edge>
+<edge source="FCN2" target="MBL2">
+  <data key="d0">998</data>
+</edge>
+<edge source="FCN3" target="MASP1">
+  <data key="d0">999</data>
+</edge>
+<edge source="FCN3" target="MASP2">
+  <data key="d0">993</data>
+</edge>
+<edge source="FCN3" target="MBL2">
+  <data key="d0">988</data>
+</edge>
+<edge source="FGA" target="HRG">
+  <data key="d0">936</data>
+</edge>
+<edge source="FGA" target="PLG">
+  <data key="d0">965</data>
+</edge>
+<edge source="FGA" target="PPBP">
+  <data key="d0">727</data>
+</edge>
+<edge source="FGA" target="THBS1">
+  <data key="d0">903</data>
+</edge>
+<edge source="FGA" target="TTR">
+  <data key="d0">773</data>
+</edge>
+<edge source="FOS" target="JUNB">
+  <data key="d0">999</data>
+</edge>
+<edge source="FOS" target="PTGS2">
+  <data key="d0">819</data>
+</edge>
+<edge source="GHR" target="SOCS2">
+  <data key="d0">993</data>
+</edge>
+<edge source="GLA" target="NEU1">
+  <data key="d0">931</data>
+</edge>
+<edge source="HAMP" target="LEAP2">
+  <data key="d0">919</data>
+</edge>
+<edge source="HBB" target="HP">
+  <data key="d0">995</data>
+</edge>
+<edge source="HELLS" target="KIF11">
+  <data key="d0">746</data>
+</edge>
+<edge source="HP" target="TTR">
+  <data key="d0">871</data>
+</edge>
+<edge source="HRG" target="PLG">
+  <data key="d0">999</data>
+</edge>
+<edge source="HRG" target="THBS1">
+  <data key="d0">786</data>
+</edge>
+<edge source="HSP90AB1" target="MAP2K1">
+  <data key="d0">761</data>
+</edge>
+<edge source="HSP90AB1" target="PRKDC">
+  <data key="d0">730</data>
+</edge>
+<edge source="HSP90AB1" target="YWHAZ">
+  <data key="d0">835</data>
+</edge>
+<edge source="IL13RA2" target="TSLP">
+  <data key="d0">771</data>
+</edge>
+<edge source="IL1RAP" target="IL33">
+  <data key="d0">999</data>
+</edge>
+<edge source="IL33" target="SIGIRR">
+  <data key="d0">827</data>
+</edge>
+<edge source="IL33" target="TSLP">
+  <data key="d0">930</data>
+</edge>
+<edge source="ILF2" target="MATR3">
+  <data key="d0">885</data>
+</edge>
+<edge source="KIF11" target="KIF15">
+  <data key="d0">983</data>
+</edge>
+<edge source="KIF11" target="KIF18A">
+  <data key="d0">970</data>
+</edge>
+<edge source="KIF11" target="KIF20A">
+  <data key="d0">980</data>
+</edge>
+<edge source="KIF11" target="KIF23">
+  <data key="d0">994</data>
+</edge>
+<edge source="KIF11" target="KIF2C">
+  <data key="d0">968</data>
+</edge>
+<edge source="KIF11" target="KIF4A">
+  <data key="d0">952</data>
+</edge>
+<edge source="KIF11" target="RACGAP1">
+  <data key="d0">978</data>
+</edge>
+<edge source="KIF11" target="TUBA1B">
+  <data key="d0">974</data>
+</edge>
+<edge source="KIF11" target="TUBB2B">
+  <data key="d0">974</data>
+</edge>
+<edge source="KIF11" target="UBE2C">
+  <data key="d0">916</data>
+</edge>
+<edge source="KIF15" target="KIF18A">
+  <data key="d0">943</data>
+</edge>
+<edge source="KIF15" target="KIF20A">
+  <data key="d0">942</data>
+</edge>
+<edge source="KIF15" target="KIF23">
+  <data key="d0">893</data>
+</edge>
+<edge source="KIF15" target="KIF2C">
+  <data key="d0">945</data>
+</edge>
+<edge source="KIF15" target="KIF4A">
+  <data key="d0">917</data>
+</edge>
+<edge source="KIF15" target="RACGAP1">
+  <data key="d0">810</data>
+</edge>
+<edge source="KIF15" target="UBE2C">
+  <data key="d0">844</data>
+</edge>
+<edge source="KIF18A" target="KIF20A">
+  <data key="d0">922</data>
+</edge>
+<edge source="KIF18A" target="KIF23">
+  <data key="d0">921</data>
+</edge>
+<edge source="KIF18A" target="KIF2C">
+  <data key="d0">954</data>
+</edge>
+<edge source="KIF18A" target="KIF4A">
+  <data key="d0">812</data>
+</edge>
+<edge source="KIF18A" target="RACGAP1">
+  <data key="d0">787</data>
+</edge>
+<edge source="KIF18A" target="TUBB2B">
+  <data key="d0">939</data>
+</edge>
+<edge source="KIF20A" target="KIF23">
+  <data key="d0">958</data>
+</edge>
+<edge source="KIF20A" target="KIF2C">
+  <data key="d0">973</data>
+</edge>
+<edge source="KIF20A" target="KIF4A">
+  <data key="d0">992</data>
+</edge>
+<edge source="KIF20A" target="LMNB1">
+  <data key="d0">731</data>
+</edge>
+<edge source="KIF20A" target="RACGAP1">
+  <data key="d0">997</data>
+</edge>
+<edge source="KIF20A" target="UBE2C">
+  <data key="d0">961</data>
+</edge>
+<edge source="KIF23" target="KIF2C">
+  <data key="d0">917</data>
+</edge>
+<edge source="KIF23" target="KIF4A">
+  <data key="d0">955</data>
+</edge>
+<edge source="KIF23" target="KPNA2">
+  <data key="d0">778</data>
+</edge>
+<edge source="KIF23" target="RACGAP1">
+  <data key="d0">999</data>
+</edge>
+<edge source="KIF23" target="UBE2C">
+  <data key="d0">834</data>
+</edge>
+<edge source="KIF23" target="YWHAZ">
+  <data key="d0">783</data>
+</edge>
+<edge source="KIF2C" target="KIF4A">
+  <data key="d0">947</data>
+</edge>
+<edge source="KIF2C" target="RACGAP1">
+  <data key="d0">845</data>
+</edge>
+<edge source="KIF2C" target="TUBA1B">
+  <data key="d0">856</data>
+</edge>
+<edge source="KIF2C" target="TUBB2B">
+  <data key="d0">924</data>
+</edge>
+<edge source="KIF2C" target="UBE2C">
+  <data key="d0">954</data>
+</edge>
+<edge source="KIF4A" target="RACGAP1">
+  <data key="d0">907</data>
+</edge>
+<edge source="KIF4A" target="UBE2C">
+  <data key="d0">905</data>
+</edge>
+<edge source="KLRB1" target="ZBTB16">
+  <data key="d0">701</data>
+</edge>
+<edge source="KPNA2" target="RACGAP1">
+  <data key="d0">714</data>
+</edge>
+<edge source="KPNA2" target="UBE2C">
+  <data key="d0">806</data>
+</edge>
+<edge source="LPCAT1" target="PLA2G2A">
+  <data key="d0">772</data>
+</edge>
+<edge source="MAP2K1" target="YWHAZ">
+  <data key="d0">840</data>
+</edge>
+<edge source="MASP1" target="MASP2">
+  <data key="d0">986</data>
+</edge>
+<edge source="MASP1" target="MBL2">
+  <data key="d0">998</data>
+</edge>
+<edge source="MASP1" target="SERPING1">
+  <data key="d0">990</data>
+</edge>
+<edge source="MASP2" target="MBL2">
+  <data key="d0">999</data>
+</edge>
+<edge source="MASP2" target="SERPING1">
+  <data key="d0">999</data>
+</edge>
+<edge source="MBL2" target="SERPING1">
+  <data key="d0">979</data>
+</edge>
+<edge source="MMP1" target="PLG">
+  <data key="d0">706</data>
+</edge>
+<edge source="MMP1" target="PTGS2">
+  <data key="d0">757</data>
+</edge>
+<edge source="MMP12" target="PLG">
+  <data key="d0">707</data>
+</edge>
+<edge source="MSH2" target="PRKDC">
+  <data key="d0">957</data>
+</edge>
+<edge source="MT1G" target="MT2A">
+  <data key="d0">783</data>
+</edge>
+<edge source="PLA2G2A" target="PTGS2">
+  <data key="d0">924</data>
+</edge>
+<edge source="PLG" target="THBS1">
+  <data key="d0">879</data>
+</edge>
+<edge source="PSMD14" target="PSMD4">
+  <data key="d0">999</data>
+</edge>
+<edge source="PTGS2" target="XDH">
+  <data key="d0">704</data>
+</edge>
+<edge source="RACGAP1" target="UBE2C">
+  <data key="d0">732</data>
+</edge>
+<edge source="S100A12" target="S100A8">
+  <data key="d0">995</data>
+</edge>
+<edge source="SFN" target="YWHAZ">
+  <data key="d0">878</data>
+</edge>
+<edge source="TUBA1B" target="TUBB2B">
+  <data key="d0">998</data>
+</edge>
+<edge source="UBE2C" target="UBE2S">
+  <data key="d0">985</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,2 @@
+cohort	tumour_expression_matched	mapped_genes	usable_genes	missing_or_constant	expression_min	expression_max
+GSE76427	115	10	10		4.948600847493355	11.76605262467942

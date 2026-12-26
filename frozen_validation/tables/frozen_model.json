@@ -1,0 +1,27 @@
+{
+  "procedure": "same revised fold-specific univariate Cox score screening top 50, L1 Coxnet path, full training-only 3-fold CV seed 142; final refit",
+  "candidate_n": 165,
+  "training_n": 304,
+  "events": 130,
+  "ratio": 0.2,
+  "alpha": 0.04160860410672211,
+  "offset": -6.42543732229789e-16,
+  "training_median_cutoff": -0.05403494040982922,
+  "training_risk_sd": 0.6553265066950618,
+  "selected_n": 10,
+  "training_apparent_C": 0.7380705160037921,
+  "sha256": {
+    "expression_normalized.tsv": "5c462423a176b0467c81464e1b3ba59b5472fe14d42328d364da59a85f440686",
+    "gdc_clinical.tsv": "ef48299e1ff022d2e4806e1a6411214d456b7bba682abc46f6751452e08cc036",
+    "archived_TCGA_risk.tsv": "b5ae45c40219711a65e6d8e3a7caabe034dc81810c2a9de979796954900fd711",
+    "meta_corrected_log2FC.tsv": "d61a8db1ddf3b332aa1943d7ef41a5d0519d0d9f5ad8143cde01db28d310d92e",
+    "frozen_coefficients.tsv": "284edd3d7e3f312f1e5b14f6f9de45e8ca2e03fa87cc3e4e6d75fd8c0b031008",
+    "frozen_baseline.tsv": "6697ba91a62c201ddfd47ca74eda0a76bd459a6400d820ef372d421773d2a33f"
+  },
+  "versions": {
+    "scikit-survival": "0.28.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5"
+  }
+}

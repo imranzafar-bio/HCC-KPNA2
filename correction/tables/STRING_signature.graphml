@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="ADA"/>
+<node id="AP2B1"/>
+<node id="CFHR3"/>
+<node id="DYNC1LI1"/>
+<node id="EIF2B4"/>
+<node id="FYN"/>
+<node id="HACE1"/>
+<node id="IL18RAP"/>
+<node id="KCTD6"/>
+<node id="KIF3A"/>
+<node id="KLRB1"/>
+<node id="KPNA2"/>
+<node id="KPNA4"/>
+<node id="LPCAT1"/>
+<node id="MMP1"/>
+<node id="POLR3A"/>
+<node id="POU2F1"/>
+<node id="RAB10"/>
+<node id="SOCS2"/>
+<node id="SQSTM1"/>
+<node id="STK39"/>
+<node id="TNFRSF11B"/>
+<node id="TRAF3"/>
+<edge source="KPNA2" target="KPNA4">
+  <data key="d0">852</data>
+</edge>
+</graph></graphml>

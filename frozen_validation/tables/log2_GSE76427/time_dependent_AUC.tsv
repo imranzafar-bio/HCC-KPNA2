@@ -1,0 +1,7 @@
+cohort	mode	months	AUC_IPCW	cases	controls
+GSE76427	full_cohort_standardized	12	0.6160232336199362	13	61
+GSE76427	full_cohort_standardized	36	0.6704150940573534	18	30
+GSE76427	full_cohort_standardized	60	0.4981827102719563	22	4
+GSE76427	full_TCGA_scaler_direct_sensitivity	12	0.5828834434634281	13	61
+GSE76427	full_TCGA_scaler_direct_sensitivity	36	0.5968715781252081	18	30
+GSE76427	full_TCGA_scaler_direct_sensitivity	60	0.43675094113309765	22	4
