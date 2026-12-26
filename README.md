@@ -1,9 +1,40 @@
-# HCC-KPNA2
-Integrative multi-omics analysis of KPNA2 in hepatocellular carcinoma (HCC), including prognostic modeling, external survival assessment, immune infiltration, protein–protein interaction networks, functional enrichment, molecular docking, and ADMET prediction.
+# KPNA2 in hepatocellular carcinoma
 
-This retrospective study archive contains coded, participant-level clinical and molecular records as well as aggregate results. Use these files for research and do not attempt re-identification. Supplied expression matrices are processed measurements. Raw sequencing reads and microarray CEL files were not supplied. Source datasets remain subject to their original terms of use. This research has no established clinical application.
+**Does higher KPNA2 expression in liver tumours translate into a reliable signal for patient survival?** This study examines that question across TCGA-LIHC and six GEO series. It integrates gene expression, copy number, DNA methylation and somatic mutations with immune profiling and survival analysis. A separate computational screen examines compounds targeting KPNA2, AURKB and EZH2.
+
+[Study inputs](inputs_public/inventory.tsv) · [Survival results](#external-overall-survival-results) · [Model coefficients](frozen_validation/tables/frozen_coefficients.tsv) · [Reproduce the analysis](#restore-and-check-files)
+
+## Key findings
+
+| Question | Evidence | Supporting files |
+|---|---|---|
+| Is KPNA2 expression higher in HCC? | All three discovery series showed higher tumour expression. The pooled log₂ difference was +1.79. Statistical significance was sensitive to the meta-analysis method. | [Primary and sensitivity estimates](correction/tables/meta_corrected_log2FC.tsv) |
+| Which molecular features track with expression? | In 364 matched TCGA cases, KPNA2 expression correlated positively with copy number (Spearman ρ = 0.35) and inversely with gene-level methylation (ρ = −0.20). | [Multi-omics results](correction/tables/omics_reanalysis.tsv) |
+| Did the survival score generalize? | The 10-gene score was fitted in 304 TCGA patients. In two complete-panel cohorts, concordance was 0.599 and 0.584. Both hazard ratio intervals included 1. | [External assessment](frozen_validation/Survival_report.md) · [Statistical checks](frozen_validation/tables/verification.tsv) |
+
+**Interpretation.** The clearest finding is the consistent direction of KPNA2 expression differences across tumour and non-tumour samples. The survival analysis evaluates a multigene score, and its clinical utility remains uncertain.
+
+## Molecular and pharmacological analyses
+
+- **Pathways and networks.** Explore the [STRING network](correction/figures/STRING_immune.pdf) of 167 immune-related genes and 298 associations, [functional enrichment](correction/tables/ORA_summary.tsv) and [Hallmark gene sets](correction/tables/GSEA_MSigDB_Hallmark_2020.tsv).
+- **Immune composition.** Compare [MCP-counter](correction/figures/MCPcounter_KPNA2.pdf) with [published CIBERSORT estimates](public_cibersort/tables/CIBERSORT_correlations.tsv) in TCGA-LIHC.
+- **Compound screening.** Trace [300 screening records](research_archive/screening.tsv) to [15 docking runs](correction/tables/docking_pose_audit.tsv) and [ADMET predictions for 12 distinct compounds](admet_cibersortx/tables/ADMET_AI_all_endpoints.tsv). Experimental binding, efficacy and safety remain untested.
+
+## External overall survival results
+
+| Series | Genes | Patients | Deaths | HR per training SD (95% CI) | P | Harrell’s C |
+|---|---:|---:|---:|---:|---:|---:|
+| GSE76427 | 10 | 115 | 23 | 1.37 (0.89–2.11) | 0.158 | 0.599 |
+| GSE116174 | 10 | 64 | 27 | 1.28 (0.88–1.84) | 0.196 | 0.584 |
+| GSE14520, exploratory | 9 | 221 | 85 | 1.49 (1.20–1.85) | 0.000347 | 0.611 |
+
+These analyses used cohort-specific expression standardization with fixed TCGA coefficients. Both complete-panel confidence intervals include a hazard ratio of 1. The exploratory reduced score cannot establish performance of the full model.
+
+[Results table](frozen_validation/tables/external_validation.tsv) · [Concordance plot](frozen_validation/figures/external_C_index.pdf) · [Coefficients](frozen_validation/tables/frozen_coefficients.tsv)
 
 ## Data and results
+
+This retrospective study archive contains coded, participant-level clinical and molecular records as well as aggregate results. Use these files for research and do not attempt re-identification. Supplied expression matrices are processed measurements. Raw sequencing reads and microarray CEL files were not supplied. Source datasets remain subject to their original terms of use. This research has no established clinical application.
 
 | Location | Contents |
 |---|---|
@@ -30,7 +61,7 @@ The two methylation uploads were byte-identical. One copy is stored. The file na
 
 Files labeled historical preserve earlier analyses and can contain superseded estimates. In particular, historical diagnostic ROC analysis concerns tissue classification. For external survival estimates use frozen_validation. The GEO series and platform are available through [NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/). Related TCGA-LIHC data are available through [GDC](https://portal.gdc.cancer.gov/projects/TCGA-LIHC), [UCSC Xena](https://xenabrowser.net/) and [cBioPortal](https://www.cbioportal.org/). Refer to the inventory for exact input hashes.
 
-## Which results belong together?
+## Analysis folders and model versions
 
 | Folder | Scope |
 | --- | --- |
@@ -41,18 +72,6 @@ Files labeled historical preserve earlier analyses and can contain superseded es
 | extension | Reference download helper |
 
 The STRING signature network and archived risk correlations refer to the earlier 23-gene model. The revised 10-gene score was fitted in 304 TCGA-LIHC patients after training-only tuning. Its complete-panel association with overall survival was inconclusive in GSE76427 and GSE116174. GSE14520 lacked CFHR3 and supports exploratory analysis of nine genes only. See [the survival report](frozen_validation/Survival_report.md). ICGC LIRI-JP could not be evaluated. No CIBERSORTx run was completed. Docking and ADMET predictions lack experimental confirmation.
-
-## External overall survival results
-
-| Series | Genes | Patients | Deaths | HR per training SD (95% CI) | P | Harrell’s C |
-|---|---:|---:|---:|---:|---:|---:|
-| GSE76427 | 10 | 115 | 23 | 1.37 (0.89–2.11) | 0.158 | 0.599 |
-| GSE116174 | 10 | 64 | 27 | 1.28 (0.88–1.84) | 0.196 | 0.584 |
-| GSE14520, exploratory | 9 | 221 | 85 | 1.49 (1.20–1.85) | 0.000347 | 0.611 |
-
-These analyses used cohort-specific expression standardization with fixed TCGA coefficients. Both complete-panel confidence intervals include a hazard ratio of 1. The exploratory reduced score cannot establish performance of the full model.
-
-[Results table](frozen_validation/tables/external_validation.tsv) · [Concordance plot](frozen_validation/figures/external_C_index.pdf) · [Coefficients](frozen_validation/tables/frozen_coefficients.tsv)
 
 ## Reproduce external scoring
 
