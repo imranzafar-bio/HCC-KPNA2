@@ -2,6 +2,8 @@
 
 **Does higher KPNA2 expression in liver tumours translate into a reliable signal for patient survival?** This study examines that question across TCGA-LIHC and six GEO series. It integrates gene expression, copy number, DNA methylation and somatic mutations with immune profiling and survival analysis. A separate computational screen examines compounds targeting KPNA2, AURKB and EZH2.
 
+[**Read the full scientific discussion**](DISCUSSION.md) · [Objectives](DISCUSSION.md#study-objectives) · [Hypotheses and findings](DISCUSSION.md#hypotheses-and-main-findings) · [Research priorities](DISCUSSION.md#research-priorities)
+
 [Supplementary information S1–S12](supplementary/) · [Summary PDF](supplementary/HCC_KPNA2_S1-S12.pdf) · [Study inputs](inputs_public/inventory.tsv) · [Survival results](#external-overall-survival-results) · [Model coefficients](frozen_validation/tables/frozen_coefficients.tsv) · [Reproduce the analysis](#restore-and-check-files)
 
 **For reviewers.** The [supplementary file register](supplementary/File_register.csv) indexes 360 supporting files. See the [download guide](supplementary/#download-the-files) for individual supplements or the complete archive.
@@ -14,7 +16,13 @@
 | Which molecular features track with expression? | In 364 matched TCGA cases, KPNA2 expression correlated positively with copy number (Spearman ρ = 0.35) and inversely with gene-level methylation (ρ = −0.20). | [Multi-omics results](correction/tables/omics_reanalysis.tsv) |
 | Did the survival score generalize? | The 10-gene score was fitted in 304 TCGA patients. In two complete-panel cohorts, concordance was 0.599 and 0.584. Both hazard ratio intervals included 1. | [External assessment](frozen_validation/Survival_report.md) · [Statistical checks](frozen_validation/tables/verification.tsv) |
 
-**Interpretation.** The clearest finding is the consistent direction of KPNA2 expression differences across tumour and non-tumour samples. The survival analysis evaluates a multigene score, and its clinical utility remains uncertain.
+## What the study adds
+
+**KPNA2 tracks a proliferative tumour phenotype.** The strongest evidence comes from the agreement between higher tumour expression, mitotic protein associations and cell-cycle activity. E2F and G2–M correlations remained strong after we removed KPNA2 from the gene sets.
+
+**Consistent selection did not guarantee external prediction.** KPNA2 was the only gene retained in all five outer training folds. In three external cohorts, every confidence interval for KPNA2 alone included a hazard ratio of 1. The complete ten-gene panel also yielded inconclusive results. The association in GSE14520 applies to a reduced nine-gene score.
+
+**The clinical question remains open.** The next test is whether measuring KPNA2 improves a clinical model in an independent cohort using a fixed assay reference. Our [discussion of clinical significance](DISCUSSION.md#survival-and-clinical-significance) explains how missing stage, follow-up duration and platform differences affect that question.
 
 ## Molecular and pharmacological analyses
 
