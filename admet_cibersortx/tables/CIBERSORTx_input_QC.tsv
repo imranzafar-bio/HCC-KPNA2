@@ -1,0 +1,17 @@
+metric	value
+source	TCGA.LIHC.sampleMap/HiSeqV2 (2017-10-13)
+source_units	log2(norm_count+1)
+output_units	linear RSEM normalized counts (not TPM)
+genes	19922
+primary_tumour_samples	371
+exact_matching_values	7391062
+max_absolute_difference	0.0
+duplicate_genes	0
+duplicate_samples	0
+missing_values	0
+minimum	0.0
+maximum	7092681.810125181
+maximum_roundtrip_error	3.552713678800501e-15
+risk_matched	304
+source_archive_sha256	0428c83e1fab78b0a58d65c22ed9cac37b8e48c53d7a32c155b81eb729184242
+uploaded_file_sha256	5c462423a176b0467c81464e1b3ba59b5472fe14d42328d364da59a85f440686

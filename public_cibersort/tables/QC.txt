@@ -1,0 +1,7 @@
+Source SHA256 8bf3d2cb511d272eeb674d59fbe44c4cdaa1d6031b9dbe06559b6b0fe2a2b305
+Pan-cancer rows 11373
+LIHC rows 424
+Primary tumour 01 rows 371; unique patients 371
+Matched KPNA2 371; risk 304
+Fraction sum max absolute error 1.7763568394002505e-15
+P<0.05 49; risk matched 44
