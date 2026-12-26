@@ -2,7 +2,9 @@
 
 **Does higher KPNA2 expression in liver tumours translate into a reliable signal for patient survival?** This study examines that question across TCGA-LIHC and six GEO series. It integrates gene expression, copy number, DNA methylation and somatic mutations with immune profiling and survival analysis. A separate computational screen examines compounds targeting KPNA2, AURKB and EZH2.
 
-[Study inputs](inputs_public/inventory.tsv) · [Survival results](#external-overall-survival-results) · [Model coefficients](frozen_validation/tables/frozen_coefficients.tsv) · [Reproduce the analysis](#restore-and-check-files)
+[Supplementary information S1–S12](supplementary/) · [Summary PDF](supplementary/HCC_KPNA2_S1-S12.pdf) · [Study inputs](inputs_public/inventory.tsv) · [Survival results](#external-overall-survival-results) · [Model coefficients](frozen_validation/tables/frozen_coefficients.tsv) · [Reproduce the analysis](#restore-and-check-files)
+
+**For reviewers.** The [supplementary file register](supplementary/File_register.csv) indexes 360 supporting files. See the [download guide](supplementary/#download-the-files) for individual supplements or the complete archive.
 
 ## Key findings
 
